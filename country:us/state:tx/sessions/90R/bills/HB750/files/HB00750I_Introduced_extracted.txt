@@ -1,0 +1,8 @@
+Title: 90(R) HB 750 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+
+================================================================================
+
+90(R) HB 750 - Introduced version - Bill Text By: Jimenez H.B. No. 750 A BILL TO BE ENTITLED AN ACT relating to the repealing of the sales tax exemption for data centers. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Sec. 151.359, Tax Code, is repealed. SECTION 2.  Sec. 151.3595, Tax Code, is repealed. SECTION 3.  Sec. 151.317, Tax Code, is amended to read as follows: (9)  use directly by a data center or large data center project that is certified by the comptroller as a qualifying data center under Section 151.359 or a qualifying large data center project under Section 151.3595 in the processing, storage, and distribution of data; (10) (9)  a direct or indirect use, consumption, or loss of electricity by an electric utility engaged in the purchase of electricity for resale; or (11) (10)  use in timber operations, including pumping for irrigation of timberland. SECTION 4.  The changes in law made by this Act do not affect tax liability accruing before the effective date of this Act. That liability continues in effect as if this Act had not been enacted, and the former law is continued in effect for the collection of taxes due and for civil and criminal enforcement of the liability for those taxes. SECTION 5.  This Act takes effect September 1, 2027.

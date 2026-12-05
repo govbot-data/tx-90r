@@ -1,0 +1,8 @@
+Title: 90(R) HB 444 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+
+================================================================================
+
+90(R) HB 444 - Introduced version - Bill Text 90R4190 SCF-D By: Martinez H.B. No. 444 A BILL TO BE ENTITLED AN ACT relating to the amount a pharmacy benefit manager may reimburse a pharmacist or pharmacy for a prescription drug. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  The heading to Section 1369.604, Insurance Code, is amended to read as follows: Sec. 1369.604.  REIMBURSEMENT OF [AFFILIATED AND NONAFFILIATED] PHARMACISTS AND PHARMACIES. SECTION 2.  Section 1369.604, Insurance Code, is amended by amending Subsection (b) and adding Subsection (c) to read as follows: (b)  A pharmacy benefit manager may not pay [an affiliated pharmacist or pharmacy a reimbursement amount that is more than the amount the pharmacy benefit manager pays] a nonaffiliated pharmacist or pharmacy an amount that is less than the amount the pharmacy benefit manager pays an affiliated pharmacist or pharmacy for the same pharmacist service. (c)  A pharmacy benefit manager may not reimburse a pharmacist or pharmacy at an amount that is less than the national average drug acquisition cost of the drug. SECTION 3.  This Act takes effect September 1, 2027.

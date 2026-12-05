@@ -1,0 +1,8 @@
+Title: 90(R) HB 163 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+
+================================================================================
+
+90(R) HB 163 - Introduced version - Bill Text 90R2463 SCR-D By: Oliverson H.B. No. 163 A BILL TO BE ENTITLED AN ACT relating to a pharmacy benefit manager's communications with a prescribing health care provider and the provider's staff by a secure digital communication system. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Subchapter D, Chapter 4151, Insurance Code, is amended by adding Section 4151.1532 to read as follows: Sec. 4151.1532.  SECURE DIGITAL COMMUNICATION SYSTEM. (a) In this section, "secure digital communication system" means an electronic communication method that protects confidential health care information by using encryption or requiring a password or other form of user authentication for access.  The term includes an encrypted e-mail, physician portal, or standardized electronic prior authorization system. (b)  A pharmacy benefit manager shall use a secure digital communication system to communicate with a prescribing health care provider and the provider's staff. (c)  A pharmacy benefit manager may not require the use of a fax to communicate with a prescribing health care provider and the provider's staff. SECTION 2.  This Act takes effect September 1, 2027.

@@ -1,0 +1,8 @@
+Title: 90(R) HB 416 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+
+================================================================================
+
+90(R) HB 416 - Introduced version - Bill Text 90R3446 LRM-D By: González of El Paso H.B. No. 416 A BILL TO BE ENTITLED AN ACT relating to a restriction on state agency deployment and use of an artificial intelligence system regarding an employment decision or confidential information. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Subchapter S, Chapter 2054, Government Code, as added by Chapter 1148 (S.B. 1964), Acts of the 89th Legislature, Regular Session, 2025, is amended by adding Section 2054.7085 to read as follows: Sec. 2054.7085.  RESTRICTION ON ARTIFICIAL INTELLIGENCE SYSTEM USE REGARDING EMPLOYMENT DECISION OR CONFIDENTIAL INFORMATION. (a) A state agency may not deploy or use an artificial intelligence system to: (1)  conduct an employee performance review or make a decision related to the review's outcome; (2)  promote or demote an employee; (3)  hire an employee; (4)  terminate an employee; or (5)  make any other employment-related decision. (b)  A state agency employee may not enter into an artificial intelligence system information that is confidential and not subject to disclosure under Chapter 552 or other law. SECTION 2.  This Act takes effect September 1, 2027.

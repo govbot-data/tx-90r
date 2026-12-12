@@ -1,0 +1,10 @@
+Title: 90(R) HB 1471 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1471 - Introduced version - Bill Text 90R5383 EMS-D By: Troxclair H.B. No. 1471 A BILL TO BE ENTITLED AN ACT relating to a requirement that certain affected landowners be notified of a proposed modification to the route of a proposed transmission line facility. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 37.054, Utilities Code, is amended by adding Subsection (d) to read as follows: (d)  In addition to any notice provided under Subsection (a), the commission shall require the applicant to provide written notice of a proposed modification to the route of a proposed transmission line facility to each landowner whose property would be affected by the modified route and to each landowner whose property would no longer be affected by the modified route. A property is affected for the purposes of this subsection if the property would be crossed or materially affected by the proposed transmission line facility. SECTION 2.  The changes in law made by this Act apply only to a proceeding that commences on or after the effective date of this Act. A proceeding affecting a certificate of public convenience and necessity that commenced before the effective date of this Act is governed by the law in effect on the date the proceeding is commenced, and that law is continued in effect for that purpose. SECTION 3.  This Act takes effect September 1, 2027.

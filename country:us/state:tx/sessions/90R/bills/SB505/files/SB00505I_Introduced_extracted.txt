@@ -1,0 +1,10 @@
+Title: 90(R) SB 505 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 505 - Introduced version - Bill Text 90R5942 GW-D By: Hall S.B. No. 505 A BILL TO BE ENTITLED AN ACT relating to judicial instruction on the parent-child relationship. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Subchapter A, Chapter 22, Government Code, is amended by adding Section 22.0121 to read as follows: Sec. 22.0121.  JUDICIAL INSTRUCTION ON PARENT-CHILD RELATIONSHIP.  (a)  The supreme court by rule shall require completion in the first two years of service of at least 24 hours of instruction on family dynamics, child development, and family law by: (1)  each trial court judge with jurisdiction over suits affecting the parent-child relationship; and (2)  each master, referee, magistrate, and associate judge with jurisdiction over matters involving a suit affecting the parent-child relationship. (b)  The rules must: (1)  require at least four hours of instruction dedicated to family violence dynamics; and (2)  specify the organizations or other entities that may provide the instruction required under this section. SECTION 2.  (a)  Not later than December 1, 2027, the Texas Supreme Court shall adopt the rules necessary to accomplish the purposes of Section 22.0121, Government Code, as added by this Act. (b)  Section 22.0121, Government Code, as added by this Act, applies only to a trial court judge elected or a master, referee, magistrate, or associate judge appointed on or after December 1, 2027.  For purposes of Section 22.0121, Government Code, as added by this Act, a trial court judge's first two years of service are the first two years of a term to which the judge is elected after December 1, 2027. SECTION 3.  This Act takes effect September 1, 2027.

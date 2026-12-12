@@ -1,0 +1,10 @@
+Title: 90(R) SB 510 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 510 - Introduced version - Bill Text 90R4711 BEE-F By: Hall S.B. No. 510 A BILL TO BE ENTITLED AN ACT relating to the ownership of breeder deer in this state. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Subchapter L, Chapter 43, Parks and Wildlife Code, is amended by adding Section 43.3515 to read as follows: Sec. 43.3515.  OWNERSHIP OF BREEDER DEER. (a)  Except as provided by Subsection (c), a breeder deer is the personal property of a deer breeder if the breeder deer is: (1)  born and raised in captivity; (2)  held in accordance with a permit issued under Section 43.352; and (3)  permanently and legibly tattooed in one ear with the unique identification number that is assigned to the deer breeder. (b)  To the extent of a conflict, this section prevails over Section 1.011 or 1.013. (c)  Subsection (a) does not apply to a breeder deer that is intentionally released into the wild from the deer breeder's facility. SECTION 2.  Section 43.3515, Parks and Wildlife Code, as added by this Act, applies to a breeder deer born before, on, or after the effective date of this Act. SECTION 3.  This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house, as provided by Section 39, Article III, Texas Constitution.  If this Act does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2027.

@@ -1,0 +1,10 @@
+Title: 90(R) HB 1455 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1455 - Introduced version - Bill Text By: Carraway H.B. No. 1455 A BILL TO BE ENTITLED AN ACT relating to repealing the requirement to display the Ten Commandments in public school classrooms. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 1.0041, Education Code, is repealed. SECTION 2.  This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house, as provided by Section 39, Article III, Texas Constitution.  If this Act does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2027.

@@ -1,0 +1,10 @@
+Title: 90(R) HB 1394 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1394 - Introduced version - Bill Text 90R1384 SCL-D By: Anchía H.B. No. 1394 A BILL TO BE ENTITLED AN ACT relating to state preemption of and the effect of certain state or federal law on certain municipal and county regulation. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  The following provisions are repealed: (1)  Section 1.004, Agriculture Code; (2)  Section 1.109, Business & Commerce Code; (3)  Chapter 102A, Civil Practice and Remedies Code; (4)  Section 1.004, Finance Code; (5)  Section 30.005, Insurance Code; (6)  Section 1.005, Labor Code; (7)  Sections 51.002 and 229.901, Local Government Code; (8)  Section 1.003, Natural Resources Code; (9)  Section 1.004, Occupations Code; (10)  Section 1.004, Property Code; and (11)  Sections 1, 2, 3, and 4, Chapter 899 (H.B. 2127), Acts of the 88th Legislature, Regular Session, 2023. SECTION 2.  This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house, as provided by Section 39, Article III, Texas Constitution. If this Act does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2027.

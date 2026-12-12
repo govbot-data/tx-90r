@@ -1,0 +1,10 @@
+Title: 90(R) SB 508 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 508 - Introduced version - Bill Text 90R4860 BEE-D By: Hall S.B. No. 508 A BILL TO BE ENTITLED AN ACT relating to increasing the penalty for the criminal offense of keeping a gambling place. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 47.04(c), Penal Code, is amended to read as follows: (c)  An offense under this section is a state jail felony [Class A misdemeanor]. SECTION 2.  Section 47.04(c), Penal Code, as amended by this Act, applies only to an offense committed on or after the effective date of this Act.  An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose.  For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date. SECTION 3.  This Act takes effect September 1, 2027.

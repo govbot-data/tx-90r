@@ -1,0 +1,10 @@
+Title: 90(R) HB 1446 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1446 - Introduced version - Bill Text 90R560 SCF-D By: Tepper H.B. No. 1446 A BILL TO BE ENTITLED AN ACT relating to the eligibility of a person who is not a United States citizen to be appointed to or serve in a public office or on an advisory board or task force. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Chapter 601, Government Code, is amended by adding Section 601.012 to read as follows: Sec. 601.012.  CITIZENSHIP REQUIRED FOR CERTAIN PUBLIC OFFICES AND ADVISORY BOARD OR TASK FORCE MEMBERSHIPS. (a) A person must be a United States citizen to be appointed to or serve in a public office, including on the governing body of a commission, board, or other agency, or on an advisory board or task force: (1)  within the executive, legislative, or judicial branch of state government; or (2)  of a political subdivision of this state. (b)  Subsection (a) does not apply to a public office for which the federal or state constitution prescribes exclusive qualification requirements. SECTION 2.  Section 601.012, Government Code, as added by this Act, applies to an appointment to a public office or an advisory board or task force that occurs before, on, or after the effective date of this Act. SECTION 3.  The term of office of a person who is not a United States citizen and who on the effective date of this Act is serving in a public office or on an advisory board or task force that is subject to Section 601.012, Government Code, as added by this Act, ends on that date. SECTION 4.  This Act takes effect September 1, 2027.

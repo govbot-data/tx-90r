@@ -1,0 +1,10 @@
+Title: 90(R) SB 489 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 489 - Introduced version - Bill Text 90R5868 SZA-D By: Hall S.B. No. 489 A BILL TO BE ENTITLED AN ACT relating to a fee charged by the Texas Department of Licensing and Regulation on each commercial transaction for electric vehicle charging and the deposit of that money to the state highway fund; authorizing a fee. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 2311.0202, Occupations Code, is amended to read as follows: Sec. 2311.0202.  FEES.  (a)  The commission by rule shall set fees in amounts sufficient to cover the costs of administering this chapter. (b)  A rule adopted under Subsection (a) must: (1)  impose a fee on each commercial transaction for electric vehicle charging of $3, to be collected by each electric vehicle supply provider and sent to the department at the end of each month; and (2)  provide that money collected by the department under Subdivision (1) shall be deposited in the state treasury to the credit of the state highway fund. (c)  An electric vehicle supply provider shall disclose a fee imposed by a rule described by Subsection (b) in accordance with Section 2311.0304. SECTION 2.  As soon as practicable after the effective date of this Act, the Texas Commission of Licensing and Regulation shall adopt the rule described by Section 2311.0202(b), Occupations Code, as added by this Act. SECTION 3.  This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house, as provided by Section 39, Article III, Texas Constitution.  If this Act does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2027.

@@ -1,0 +1,10 @@
+Title: 90(R) SB 507 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 507 - Introduced version - Bill Text 90R7032 ZAG-D By: Hall S.B. No. 507 A BILL TO BE ENTITLED AN ACT relating to the right of a member of the public to address a governmental body at an open meeting of the body. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Sections 551.007(a), (b), and (c), Government Code, are amended to read as follows: (a)  This section applies only to a governmental body described by: (1)  Section 551.001(3)(A) that is within the executive branch of state government; or (2)  Sections 551.001(3)(B)-(L). (b)  A governmental body shall allow each member of the public who desires to address the body regarding a matter within the jurisdiction [an item on an agenda for an open meeting] of the body to address the body regarding the matter [item at the meeting] before or during any open meeting of the body [the body's consideration of the item]. (c)  A governmental body may adopt reasonable rules regarding the public's right to address the body under this section, including rules that limit the total amount of time that a member of the public may address the body on any matter, which may not be less than two minutes [a given item]. SECTION 2.  The changes in law made by this Act apply only to an open meeting held on or after the effective date of this Act. SECTION 3.  This Act takes effect September 1, 2027.

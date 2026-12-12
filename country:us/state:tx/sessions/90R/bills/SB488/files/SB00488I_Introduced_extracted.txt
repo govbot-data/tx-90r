@@ -1,0 +1,10 @@
+Title: 90(R) SB 488 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 488 - Introduced version - Bill Text 90R5910 GJD-D By: Zaffirini S.B. No. 488 A BILL TO BE ENTITLED AN ACT relating to a notification of sex offender registration requirements for certain defendants or juveniles on case disposition. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Article 42.03, Code of Criminal Procedure, is amended by adding Section 6 to read as follows: Sec. 6.  If the defendant is convicted of an offense for which the defendant is required to register as a sex offender under Chapter 62, the court after pronouncing the sentence shall orally inform the defendant of the registration requirement. SECTION 2.  Article 42A.101, Code of Criminal Procedure, is amended by adding Subsection (c) to read as follows: (c)  Immediately after a defendant is placed on deferred adjudication community supervision under Subsection (a) for an offense for which the defendant is required to register as a sex offender under Chapter 62, the judge shall orally inform the defendant of the registration requirement. SECTION 3.  Section 54.04, Family Code, is amended by adding Subsection (h-1) to read as follows: (h-1)  If the child's adjudication requires registration as a sex offender under Chapter 62, Code of Criminal Procedure, the court shall, at the end of the disposition hearing, orally inform the child of the registration requirement. SECTION 4.  The changes in law made by this Act apply to a pronouncement of sentence, placement on deferred adjudication community supervision, or juvenile disposition, as applicable, that occurs on or after the effective date of this Act, regardless of whether the underlying offense or conduct occurred before, on, or after that date. SECTION 5.  This Act takes effect September 1, 2027.

@@ -1,0 +1,89 @@
+{
+  "legislative_session": "90R",
+  "identifier": "HB 1185",
+  "title": "Relating to certain duties of the owner or operator of a residential child detention facility.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Aliens (I0032)",
+    "CRIMINAL RECORDS (S0008)",
+    "City Government--Land Use & Zoning (I0064)",
+    "County Government--Land Use & Zoning (I0098)",
+    "Minors--General (I0537)",
+    "PUBLIC SAFETY, DEPARTMENT OF (V0251)"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-tx-90r-hb1185"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Filed",
+      "date": "2026-11-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:36:17Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Wooten",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Wooten\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "http://capitol.texas.gov/tlodocs/90R/billtext/html/HB01185I.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://capitol.texas.gov/tlodocs/90R/billtext/pdf/HB01185I.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01100_HB01199/HB 1185.xml",
+      "note": ""
+    },
+    {
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1185",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:tx/government",
+    "name": "Texas",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:tx"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:36:17Z",
+    "text_extraction_latest_update": "2026-12-05T18:16:48.951176Z"
+  }
+}

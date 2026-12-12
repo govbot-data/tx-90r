@@ -1,0 +1,10 @@
+Title: 90(R) HB 1461 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1461 - Introduced version - Bill Text 90R5226 CMO-D By: Plesa H.B. No. 1461 A BILL TO BE ENTITLED AN ACT relating to the applicability of public school reporting requirements to education service providers participating in the education savings account program. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Subchapter J, Chapter 29, Education Code, is amended by adding Section 29.3582 to read as follows: Sec. 29.3582.  APPLICATION OF REPORTING REQUIREMENTS TO EDUCATION SERVICE PROVIDERS. An education service provider that receives money distributed under the program is subject to any reporting requirement that applies to a school district, the board of trustees of a school district, or public school students, including requirements imposed by a state agency or entity other than the agency.  An education service provider subject to reporting requirements under this section shall provide the report not later than the 30th day after the date on which a public school must provide the same report. SECTION 2.  This Act applies beginning with the 2027-2028 school year. SECTION 3.  This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house, as provided by Section 39, Article III, Texas Constitution.  If this Act does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2027.

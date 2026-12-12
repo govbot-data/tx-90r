@@ -1,0 +1,10 @@
+Title: 90(R) HB 1402 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1402 - Introduced version - Bill Text 90R5298 JSW-D By: Martinez H.B. No. 1402 A BILL TO BE ENTITLED AN ACT relating to a requirement that the Texas Department of Motor Vehicles establish a standard of uniform cargo liability for motor carriers transporting household goods. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 643.152, Transportation Code, is amended to read as follows: Sec. 643.152.  [VOLUNTARY] STANDARDS. (a) The department may establish voluntary standards for uniform cargo liability, uniform bills of lading or receipts for cargo being transported, and uniform cargo credit. (b)  Notwithstanding Subsection (a), the department shall establish a mandatory standard for uniform cargo liability for motor carriers transporting household goods of at least $0.60 per pound, per item. (c)  Except as provided by Subsection (b), a [A] standard adopted under this section must be consistent with Subtitle IV, Title 49, United States Code, or a regulation adopted under that law. SECTION 2.  As soon as practicable after the effective date of this Act, the Texas Department of Motor Vehicles shall adopt the standard required by Section 643.152(b), Transportation Code, as added by this Act. SECTION 3.  This Act takes effect September 1, 2027.

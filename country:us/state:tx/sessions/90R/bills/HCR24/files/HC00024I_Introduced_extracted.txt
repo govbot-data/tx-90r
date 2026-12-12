@@ -1,0 +1,10 @@
+Title: 90(R) HCR 24 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HCR 24 - Introduced version - Bill Text 90R6974 KRT-D By: Shofner H.C.R. No. 24 CONCURRENT RESOLUTION WHEREAS, The marching band of Carlisle High School in Henderson reached the pinnacle of success by claiming the 1A/2A state championship in the UIL State Military Class Marching Band Contest, held at Baylor University in Waco on October 27, 2026; and WHEREAS, The Carlisle Indian Band earned its place in the finals by receiving a Division 1 rating at the UIL Region 21 Marching Contest on October 17; at the state event, the ensemble competed against nine of the top marching bands in Texas, ultimately earning a total score of 10 in the final round to claim the coveted championship; and WHEREAS, Over the course of the season, the members of the Carlisle ensemble honed their skills in utilizing precise movements to create the coordinated formations that define military-style marching bands; they are ably led by head director Isaac Fergerson and assistant directors Gabrielle Guidry and Sebastian Hernandez; and WHEREAS, Through their hard work, dedication, and commitment to excellence, the talented young musicians of the Carlisle High School band have proven themselves to be one of the premier marching bands in the Lone Star State, and they are a source of great pride to their school and community; now, therefore, be it RESOLVED, That the 90th Legislature of the State of Texas hereby congratulate the Carlisle High School band on winning the 1A/2A championship at the 2026 UIL State Military Class Marching Band Contest and extend to all those associated with the ensemble sincere best wishes for continued success; and, be it further RESOLVED, That an official copy of this resolution be prepared for the band as an expression of high regard by the Texas House of Representatives and Senate.

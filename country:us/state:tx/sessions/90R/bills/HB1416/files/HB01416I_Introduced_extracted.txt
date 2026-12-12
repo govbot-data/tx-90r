@@ -1,0 +1,10 @@
+Title: 90(R) HB 1416 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1416 - Introduced version - Bill Text 90R4976 JSW-D By: Metcalf H.B. No. 1416 A BILL TO BE ENTITLED AN ACT relating to the delivery of notice and information in connection with an application for court-ordered mental health services. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 574.006(b), Health and Safety Code, is amended to read as follows: (b)  A copy of the application and the written notice shall be delivered to the proposed patient's parent, if the proposed patient is a minor, to the proposed patient's appointed guardian, if the proposed patient is the subject of a guardianship, or to each managing and possessory conservator that has been appointed for the proposed patient: (1)  in person, including hand delivery by courier with the courier's proof of delivery receipt; (2)  [or sent] by certified or registered mail, return receipt requested, with return receipt; (3)  by a private delivery service designated as a designated delivery service by the United States Secretary of the Treasury under Section 7502(f)(2), Internal Revenue Code of 1986, with proof of delivery receipt; or (4)  by electronic delivery, including e-mail or facsimile [to the proposed patient's: [(1) parent, if the proposed patient is a minor; [(2) appointed guardian, if the proposed patient is the subject of a guardianship; or [(3) each managing and possessory conservator that has been appointed for the proposed patient]. SECTION 2.  This Act takes effect September 1, 2027.

@@ -1,0 +1,10 @@
+Title: 90(R) SB 513 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 513 - Introduced version - Bill Text 90R5920 AND-D By: Hinojosa of Hidalgo S.B. No. 513 A BILL TO BE ENTITLED AN ACT relating to a recognized designation under a public school's local optional teacher designation system for a classroom teacher who is a licensed and certified dyslexia practitioner or therapist. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 21.3521, Education Code, is amended by adding Subsection (c-2) to read as follows: (c-2)  Notwithstanding performance standards established under Subsection (b), a classroom teacher may be designated as a recognized teacher if the teacher: (1)  holds a licensed dyslexia practitioner or licensed dyslexia therapist license under Chapter 403, Occupations Code; and (2)  is certified as a Certified Academic Language Practitioner or Certified Academic Language Therapist by the Academic Language Therapy Association. SECTION 2.  This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house, as provided by Section 39, Article III, Texas Constitution.  If this Act does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2027.

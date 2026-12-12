@@ -1,0 +1,10 @@
+Title: 90(R) SB 490 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 490 - Introduced version - Bill Text 90R5030 DNA-D By: Hall S.B. No. 490 A BILL TO BE ENTITLED AN ACT relating to a required warning notice in an advertisement or promotion for a vaccine; imposing a civil penalty. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Subchapter A, Chapter 161, Health and Safety Code, is amended by adding Section 161.01036 to read as follows: Sec. 161.01036.  VACCINE WARNING NOTICE REQUIRED; CIVIL PENALTY. (a) A person who advertises or promotes the availability of a vaccine shall prominently include in the advertisement or promotion the following statement: "CAUTION: Vaccines are pharmaceutical products that carry a risk of side effects, injury, and death. Make sure you are fully informed before consenting to any medical treatment or product." (b)  The statement required under Subsection (a) must be: (1)  disclosed in a clear, conspicuous, and easily readable manner in any visual advertisement or promotional material; and (2)  delivered audibly in any audiovisual or audio-only advertisement or promotional material. (c)  A person who violates this section is liable to this state for a civil penalty of $1,000 for each violation and for each day the violation occurs. The attorney general may bring an action to recover the civil penalty imposed under this subsection and may recover reasonable attorney's fees and court costs incurred in bringing an action under this subsection. (d)  The executive commissioner shall adopt rules necessary to implement this section. SECTION 2.  This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house, as provided by Section 39, Article III, Texas Constitution.  If this Act does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2027.

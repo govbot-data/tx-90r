@@ -1,0 +1,8 @@
+Title: 90(R) HB 914 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+
+================================================================================
+
+90(R) HB 914 - Introduced version - Bill Text 90R3665 SCR-D By: Lalani H.B. No. 914 A BILL TO BE ENTITLED AN ACT relating to the required disclosure to a consumer that the consumer is interacting with an artificial intelligence system. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 552.051(b), Business & Commerce Code, is amended to read as follows: (b)  A person [governmental agency] that makes available an artificial intelligence system intended to interact with consumers shall disclose to each consumer, before or at the time of interaction, that the consumer is interacting with an artificial intelligence system. SECTION 2.  This Act takes effect September 1, 2027.

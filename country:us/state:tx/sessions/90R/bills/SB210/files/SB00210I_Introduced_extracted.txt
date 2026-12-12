@@ -1,0 +1,8 @@
+Title: 90(R) SB 210 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+
+================================================================================
+
+90(R) SB 210 - Introduced version - Bill Text 90R2027 SCR-D By: West S.B. No. 210 A BILL TO BE ENTITLED AN ACT relating to provision of electronic notice by a county clerk to a real property owner of a record relating to the owner's property that is filed for recording in the real property records of the county. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Chapter 191, Local Government Code, is amended by adding Section 191.0091 to read as follows: Sec. 191.0091.  ELECTRONIC NOTIFICATION SYSTEM. (a)  Each county clerk shall maintain a system to allow the record owner of real property to automatically receive electronic notification when a record relating to the property is filed for recording in the real property records of the county. (b)  The electronic notification system described by Subsection (a) must allow the county clerk to notify the property owner by: (1)  e-mail; or (2)  text messaging. SECTION 2.  This Act takes effect September 1, 2027.

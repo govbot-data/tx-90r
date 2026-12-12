@@ -1,0 +1,10 @@
+Title: 90(R) HCR 26 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HCR 26 - Introduced version - Bill Text 90R4655 KSM-F By: Shofner H.C.R. No. 26 CONCURRENT RESOLUTION RESOLVED, That the 90th Legislature of the State of Texas hereby designate Galatians 5:13 of the New Living Translation of the Bible--"For you have been called to live in freedom, my brothers and sisters. But don't use your freedom to satisfy your sinful nature. Instead, use your freedom to serve one another in love."--as the official Bible Verse of the Texas Legislature.

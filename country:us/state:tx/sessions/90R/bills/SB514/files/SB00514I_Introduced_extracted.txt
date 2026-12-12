@@ -1,0 +1,10 @@
+Title: 90(R) SB 514 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 514 - Introduced version - Bill Text 90R5367 AMF-D By: Hinojosa of Hidalgo S.B. No. 514 A BILL TO BE ENTITLED AN ACT relating to a judgment in an action against a person falsely implying governmental affiliation. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 150C.002(c), Civil Practice and Remedies Code, is amended to read as follows: (c)  If the court finds that the person against whom the injunctive relief is sought wilfully intended to imply governmental affiliation with the governmental unit, the court, in the court's discretion, may: (1)  enter judgment in an amount not to exceed three times the amount of the entity's profits and the governmental unit's damages; and (2)  award reasonable attorney's fees and court costs to the governmental unit. SECTION 2.  The change in law made by this Act applies only to an action filed on or after the effective date of this Act. An action filed before the effective date of this Act is governed by the law in effect on the date the action was filed, and the former law is continued in effect for that purpose. SECTION 3.  This Act takes effect September 1, 2027.

@@ -8,7 +8,8 @@
   ],
   "subject": [
     "Abortion (I0005)",
-    "Crimes--Against Persons--Sexual (I0171)"
+    "Crimes--Against Persons--Sexual (I0171)",
+    "PREGNANCY & CHILDBIRTH (S0294)"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -78,7 +79,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HB 1431",
+      "legislative_session": "90R",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",

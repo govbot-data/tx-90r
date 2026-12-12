@@ -46,9 +46,9 @@
   ],
   "related_bills": [
     {
-      "identifier": "SB 106",
+      "identifier": "HB 1240",
       "legislative_session": "90R",
-      "relation_type": "companion"
+      "relation_type": "related"
     }
   ],
   "versions": [

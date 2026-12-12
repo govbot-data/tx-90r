@@ -33,11 +33,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Ochoa",
+      "name": "Ochoa, Jr.",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"name\": \"Ochoa\"}",
+      "person_id": "~{\"name\": \"Ochoa, Jr.\"}",
       "organization_id": null
     }
   ],

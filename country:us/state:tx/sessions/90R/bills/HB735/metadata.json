@@ -49,6 +49,11 @@
       "identifier": "SB 294",
       "legislative_session": "90R",
       "relation_type": "companion"
+    },
+    {
+      "identifier": "HB 1081",
+      "legislative_session": "90R",
+      "relation_type": "related"
     }
   ],
   "versions": [

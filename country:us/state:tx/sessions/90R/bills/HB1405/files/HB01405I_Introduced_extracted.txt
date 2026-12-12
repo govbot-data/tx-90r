@@ -1,0 +1,10 @@
+Title: 90(R) HB 1405 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1405 - Introduced version - Bill Text 90R6288 JSW-F By: Isaac H.B. No. 1405 A BILL TO BE ENTITLED AN ACT relating to increasing the criminal penalty for the offense of practicing chiropractic without a license. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 201.605(b), Occupations Code, is amended to read as follows: (b)  An [Except as provided by Subsection (c), an] offense under this section is a felony of the third degree [Class A misdemeanor]. SECTION 2.  Section 201.605(c), Occupations Code, is repealed. SECTION 3.  The change in law made by this Act applies only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date. SECTION 4.  This Act takes effect September 1, 2027.

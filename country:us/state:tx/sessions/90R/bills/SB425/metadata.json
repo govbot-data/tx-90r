@@ -7,7 +7,8 @@
     "bill"
   ],
   "subject": [
-    "City Government--Annexation (I0063)"
+    "City Government--Annexation (I0063)",
+    "TEXAS-MEXICO BORDER (G11ZC)"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -53,7 +54,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HB 1537",
+      "legislative_session": "90R",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",

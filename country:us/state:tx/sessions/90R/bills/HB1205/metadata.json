@@ -8,6 +8,7 @@
   ],
   "subject": [
     "CONSTABLES (S2357)",
+    "City Government--General (I0060)",
     "County Government--Employees/Officers (I0095)",
     "Law Enforcement (I0510)",
     "SHERIFFS (S1013)"
@@ -43,7 +44,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "SB 535",
+      "legislative_session": "90R",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",

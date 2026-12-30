@@ -7,6 +7,7 @@
     "bill"
   ],
   "subject": [
+    "FAMILY PLANNING & BIRTH CONTROL (S0466)",
     "Family--Child Protection (I0351)",
     "Family--Parent & Child (I0355)",
     "Health Care Providers (I0387)",
@@ -56,7 +57,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HB 1533",
+      "legislative_session": "90R",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",

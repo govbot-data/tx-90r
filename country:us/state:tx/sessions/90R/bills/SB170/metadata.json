@@ -11,6 +11,7 @@
     "Crimes--Against Property (I0175)",
     "Criminal Procedure--General (I0208)",
     "Criminal Procedure--Sentencing & Punishment (I0205)",
+    "Vehicles & Traffic--General (I0865)",
     "Weapons (I0887)"
   ],
   "abstracts": [],
@@ -57,7 +58,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "SB 540",
+      "legislative_session": "90R",
+      "relation_type": "related"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",

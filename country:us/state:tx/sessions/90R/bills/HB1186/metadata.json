@@ -7,7 +7,9 @@
     "bill"
   ],
   "subject": [
-    "Family--Marriage Relationship (I0350)"
+    "Family--Marriage Relationship (I0350)",
+    "MARRIAGE LICENSES (S0031)",
+    "Minors--General (I0537)"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -40,7 +42,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HB 758",
+      "legislative_session": "90R",
+      "relation_type": "related"
+    },
+    {
+      "identifier": "HB 1095",
+      "legislative_session": "90R",
+      "relation_type": "related"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",

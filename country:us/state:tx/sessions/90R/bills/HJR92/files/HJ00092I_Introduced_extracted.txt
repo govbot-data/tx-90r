@@ -1,0 +1,10 @@
+Title: 90(R) HJR 92 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HJR 92 - Introduced version - Bill Text 90R5044 ZAG-D By: Howard H.J.R. No. 92 A JOINT RESOLUTION proposing a constitutional amendment to limit the service of certain appointed and salaried officeholders after the expiration of the officeholder's term of office. BE IT RESOLVED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 17(b), Article XVI, Texas Constitution, is amended to read as follows: (b)  Following the expiration of a term of an appointive office that is filled by appointment of the Governor with the advice and consent of the Senate [and that is not an office for which the officer receives a salary], the period for which the officer shall continue to perform the duties of office under Subsection (a) of this section ends on the last day of the first regular session of the Legislature that begins after the expiration of the term. SECTION 2.  This proposed constitutional amendment shall be submitted to the voters at an election to be held November 2, 2027. The ballot shall be printed to permit voting for or against the proposition: "The constitutional amendment to limit the service of certain appointed and salaried officeholders after the expiration of the officeholder's term of office."

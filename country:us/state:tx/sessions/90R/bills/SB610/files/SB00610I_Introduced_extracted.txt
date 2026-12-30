@@ -1,0 +1,10 @@
+Title: 90(R) SB 610 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 610 - Introduced version - Bill Text 90R5821 EBK-D By: Blanco S.B. No. 610 A BILL TO BE ENTITLED AN ACT relating to a health care practitioner's continuing education compliance. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 112.103, Occupations Code, is amended by amending Subsection (a) and adding Subsection (a-1) to read as follows: (a)  Notwithstanding any other law and subject to Subsection (a-1), a licensing entity may not renew a health care practitioner's license unless the licensing entity verifies that the health care practitioner has complied with any continuing education requirements of the licensing entity. (a-1)  A licensing entity may not revoke or modify the status of a health care practitioner's license based on the practitioner's failure to comply with the continuing education requirement until the 46th day after the license renewal date. SECTION 2.  This Act takes effect September 1, 2027.

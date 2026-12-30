@@ -1,0 +1,10 @@
+Title: 90(R) HB 1546 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1546 - Introduced version - Bill Text 90R6133 DRS-D By: Geren H.B. No. 1546 A BILL TO BE ENTITLED AN ACT relating to the authority of a municipality or county to regulate the size of a lot with on-site sewage facilities. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 366.032, Health and Safety Code, is amended by amending Subsection (b) and adding Subsection (d) to read as follows: (b)  Except as provided by Subsection (d), if [If] the order or resolution adopts more stringent standards for on-site sewage disposal systems than this chapter or the commission's standards and provides greater public health and safety protection, the authorized agent's order or resolution prevails over this chapter or the standards. (d)  Notwithstanding any other law, an authorized agent that is a municipality or county may not adopt or enforce standards that regulate minimum lot sizes of lots served by on-site sewage disposal systems that are more stringent than this chapter or the commission's standards. SECTION 2.  Section 366.032, Health and Safety Code, as amended by this Act, applies only to a plat application filed on or after the effective date of this Act. SECTION 3.  This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house, as provided by Section 39, Article III, Texas Constitution.  If this Act does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2027.

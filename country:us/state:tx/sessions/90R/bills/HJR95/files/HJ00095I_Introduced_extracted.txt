@@ -1,0 +1,10 @@
+Title: 90(R) HJR 95 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HJR 95 - Introduced version - Bill Text 90R2604 JRR-D By: Hopper H.J.R. No. 95 A JOINT RESOLUTION proposing a constitutional amendment to repeal the constitutional provision prohibiting outlawry or the transportation of a person out of state for an offense committed within the state. BE IT RESOLVED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 20, Article I, Texas Constitution, is repealed. SECTION 2.  This proposed constitutional amendment shall be submitted to the voters at an election to be held November 2, 2027. The ballot shall be printed to permit voting for or against the proposition:  "The constitutional amendment to repeal the constitutional provision prohibiting outlawry or the transportation of a person out of state for an offense committed within the state."

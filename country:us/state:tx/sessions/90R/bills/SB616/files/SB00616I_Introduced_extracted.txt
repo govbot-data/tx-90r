@@ -1,0 +1,10 @@
+Title: 90(R) SB 616 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 616 - Introduced version - Bill Text 90R6380 HMJ-F By: Zaffirini S.B. No. 616 A BILL TO BE ENTITLED AN ACT relating to eliminating the observation instruction requirement from the driver education course curriculum. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 1001.001(14), Education Code, is amended to read as follows: (14)  "In-person driver education provider" means a business that provides driver education courses in person, including behind-the-wheel instruction, classroom instruction, [observation instruction,] or driver's license examinations. SECTION 2.  Section 1001.101(b), Education Code, is amended to read as follows: (b)  The commission by rule shall prescribe the minimum number of hours of classroom instruction[, observation instruction,] and behind-the-wheel instruction that must be completed for a driver education course to be approved under this chapter. SECTION 3.  This Act takes effect September 1, 2027.

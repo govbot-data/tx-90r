@@ -1,0 +1,10 @@
+Title: 90(R) HJR 96 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HJR 96 - Introduced version - Bill Text 90R6182 SZA-F By: Tepper H.J.R. No. 96 A JOINT RESOLUTION proposing a constitutional amendment to authorize the rounding of cash payments made to or by this state or a political subdivision of this state to the nearest zero or five cents. BE IT RESOLVED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Article III, Texas Constitution, is amended by adding Section 55a to read as follows: Sec. 55a.  (a) Notwithstanding any other provision of this constitution, the legislature by general law may authorize the rounding of the amount of a cash payment made to or by this state or a political subdivision of this state to the nearest zero or five cents and may provide for related accounting, allocation, reconciliation, and remittance adjustments. (b)  A rounded cash payment made in accordance with a general law adopted under Subsection (a) of this section: (1)  fully satisfies the underlying obligation; and (2)  may not be construed as: (A)  a grant of public money or thing of value in violation of Section 51 or 52 of this article; (B)  extra compensation in violation of Section 53 of this article; (C)  a release or extinguishment of an indebtedness, liability, or obligation in violation of Section 55 of this article; or (D)  a diversion of constitutionally dedicated money. SECTION 2.  This proposed constitutional amendment shall be submitted to the voters at an election to be held November 2, 2027. The ballot shall be printed to permit voting for or against the proposition: "The constitutional amendment to authorize the rounding of cash payments made to or by this state or a political subdivision of this state to the nearest zero or five cents."

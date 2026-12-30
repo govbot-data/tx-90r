@@ -1,0 +1,10 @@
+Title: 90(R) SB 549 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 549 - Introduced version - Bill Text 90R7121 GW-D By: Menéndez S.B. No. 549 A BILL TO BE ENTITLED AN ACT relating to the collection and confidentiality of information regarding firearms in agency foster homes. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Sections 42.042(e-6), (e-7), (e-8), and (e-9), Human Resources Code, are repealed. SECTION 2.  This Act takes effect September 1, 2027.

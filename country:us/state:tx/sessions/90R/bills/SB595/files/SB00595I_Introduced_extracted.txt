@@ -1,0 +1,10 @@
+Title: 90(R) SB 595 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 595 - Introduced version - Bill Text 90R1310 KRM-D By: Cook of Harris, Alvarado, Miles S.B. No. 595 A BILL TO BE ENTITLED AN ACT relating to the notice and hearing requirements for concrete batch plants operating under a standard permit or permit by rule. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 382.058(a), Health and Safety Code, is amended to read as follows: (a)  A person may not begin construction on or relocate any concrete plant that performs wet batching, dry batching, or central mixing under a standard permit under Section 382.05195 or a permit by rule adopted by the commission under Section 382.05196 unless the person has complied with the notice and opportunity for hearing provisions under Section 382.056.  Notwithstanding Section 382.056(r), this subsection requires compliance with Section 382.056 for: (1)  the relocation or change of location of a portable concrete plant to a site where a portable concrete plant has been located at any time during the previous two years; and (2)  the operation of a concrete plant located temporarily in the right-of-way, or contiguous to the right-of-way, of a public works project. SECTION 2.  Section 382.058(b), Health and Safety Code, is repealed. SECTION 3.  Section 382.058(a), Health and Safety Code, as amended by this Act, applies only to an application for an authorization to use a permit filed with the Texas Commission on Environmental Quality on or after the effective date of this Act. An application for an authorization to use a permit filed before the effective date of this Act is governed by the law in effect on the date of filing, and that law is continued in effect for that purpose. SECTION 4.  This Act takes effect September 1, 2027.

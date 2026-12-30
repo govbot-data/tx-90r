@@ -1,0 +1,10 @@
+Title: 90(R) SB 524 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 524 - Introduced version - Bill Text 90R6553 SZA-D By: Rehmet S.B. No. 524 A BILL TO BE ENTITLED AN ACT relating to expedited driver's license office appointments for persons who are 79 years of age or older. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 521.002, Transportation Code, is amended to read as follows: Sec. 521.002.  CONVENIENCE TO PUBLIC.  (a)  The department shall implement its duties under this chapter in the manner that provides the greatest convenience to the public. (b)  The department by rule shall establish a system to provide each person who is 79 years of age or older the opportunity to receive an expedited same-day appointment at a driver's license office on a walk-in basis. SECTION 2.  This Act takes effect September 1, 2027.

@@ -1,0 +1,10 @@
+Title: 90(R) SB 571 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 571 - Introduced version - Bill Text 90R3216 SCF-F By: Miles S.B. No. 571 A BILL TO BE ENTITLED AN ACT relating to a process for developing policies and standards for first call resolution rates for health and human services system hotlines and call centers. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 525.0159(a), Government Code, is amended to read as follows: (a)  The commission shall establish a process to ensure all health and human services system hotlines and call centers are necessary and appropriate. Under the process, the commission shall: (1)  develop criteria for use in assessing whether a hotline or call center serves an ongoing purpose; (2)  develop and maintain an inventory of all system hotlines and call centers; (3)  use the inventory and assessment criteria the commission develops under this subsection to periodically consolidate hotlines and call centers along appropriate functional lines; (4)  develop an approval process designed to ensure that a newly established hotline or call center, including the telephone system and contract terms for the hotline or call center, meets policies and standards the commission establishes; and (5)  develop policies and standards for hotlines and call centers that: (A)  include quality and quantity performance measures and benchmarks; and (B)  may include policies and standards for: (i)  client satisfaction with call resolution; (ii)  accuracy of information provided; (iii)  the percentage of received calls that are answered; (iv)  the amount of time a caller spends on hold; [and] (v)  call abandonment rates; and (vi)  first call resolution rates for issues related to billing, claims, authorizations, provider enrollment, and other electronic claims processes. SECTION 2.  This Act takes effect September 1, 2027.

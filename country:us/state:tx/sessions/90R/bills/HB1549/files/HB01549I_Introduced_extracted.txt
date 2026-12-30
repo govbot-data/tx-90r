@@ -1,0 +1,10 @@
+Title: 90(R) HB 1549 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1549 - Introduced version - Bill Text 90R6651 JDK-D By: Moody H.B. No. 1549 A BILL TO BE ENTITLED AN ACT relating to the prosecution and punishment of the offense of deceptive business practices. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 32.42, Penal Code, is amended by amending Subsection (c) and adding Subsection (e) to read as follows: (c)  An offense under Subsections (b)(1), (b)(2), (b)(3), (b)(4), (b)(5), and (b)(6) is[: [(1)  a Class C misdemeanor if the actor commits an offense with criminal negligence and if he has not previously been convicted of a deceptive business practice; or [(2)]  a Class A misdemeanor, except that the offense is a Class C misdemeanor if the actor commits the [an] offense with criminal negligence and the actor [intentionally, knowingly, recklessly or if he] has not been previously convicted of an offense [a Class B or C misdemeanor] under this section. (e)  In the prosecution of an offense under this section, evidence that the actor has previously participated in recent transactions other than, but similar to, the transaction on which the prosecution against the actor is based is admissible for the purpose of showing the knowledge or intent of the actor. SECTION 2.  The changes in law made by this Act apply only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date. SECTION 3.  This Act takes effect September 1, 2027.

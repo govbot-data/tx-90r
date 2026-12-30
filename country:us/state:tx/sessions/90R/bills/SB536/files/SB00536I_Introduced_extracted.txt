@@ -1,0 +1,10 @@
+Title: 90(R) SB 536 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 536 - Introduced version - Bill Text 90R5144 ANG-D By: Rehmet S.B. No. 536 A BILL TO BE ENTITLED AN ACT relating to the number of individuals for which a school district may receive preparing and retaining educators through partnership program allotments under the Foundation School Program. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 48.157, Education Code, is amended by amending Subsections (f) and (g) and adding Subsection (f-1) to read as follows: (f)  Unless a greater number of individuals is provided for by appropriation for that school year, a school district may receive an allotment for a school year for not more than: (1)  except as provided by Subsections (f-1) and [Subsection] (g), 40 individuals under each of Subsections (b)(2), (4), and (5); and (2)  [a total of 80 individuals] under Subsections (b)(1) and (3), a total of: (A)  80 individuals, for a district not described by Subsection (f-1); or (B)  100 individuals, for a district described by Subsection (f-1). (f-1)  A school district may receive an allotment under each of Subsections (b)(2) and (5) for not more than 80 individuals if: (1)  a majority of the students enrolled at the district are educationally disadvantaged; or (2)  the district is subject to an intervention or sanction under Chapter 39A. (g)  If the number of [more than 40] individuals [are] eligible to receive an allotment under Subsection (b)(2) for a school district exceeds the limitation under Subsection (f)(1) or (f-1) as applicable, the district is entitled to an allotment under Subsection (b)(1) for those individuals, subject to the limitation under Subsection (f)(2). SECTION 2.  This Act takes effect September 1, 2027.

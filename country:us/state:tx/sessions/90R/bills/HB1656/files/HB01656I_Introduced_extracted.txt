@@ -1,0 +1,10 @@
+Title: 90(R) HB 1656 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1656 - Introduced version - Bill Text By: Mizani H.B. No. 1656 A BILL TO BE ENTITLED AN ACT relating to a sales and use tax exemption for certain fire safety and carbon monoxide detection products. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  This Act may be cited as the Texas Household Safety Essentials Tax Relief Act. SECTION 2.  Subchapter H, Chapter 151, Tax Code, is amended by adding Section 151.3566 to read as follows: Sec. 151.3566.  FIRE SAFETY AND CARBON MONOXIDE DETECTION PRODUCTS. (a)  The sale, storage, use, or other consumption of a portable fire extinguisher, smoke detector or alarm, carbon monoxide detector or alarm, or combination smoke and carbon monoxide detector or alarm is exempted from the taxes imposed by this chapter. (b)  The exemption applies year-round without regard to price or quantity, including to a component sold with the eligible item as part of that item. The exemption does not apply to separately sold components or accessories, fixed fire suppression systems, or taxable services. (c)  The exemption provided by this section applies to all local sales and use taxes imposed in this state. SECTION 3.  Section 151.3565(b)(3)(J), Tax Code, is repealed. SECTION 4.  The change in law made by this Act does not affect tax liability accruing before the effective date of this Act, and the former law is continued in effect for that purpose. SECTION 5.  This Act takes effect October 1, 2027.

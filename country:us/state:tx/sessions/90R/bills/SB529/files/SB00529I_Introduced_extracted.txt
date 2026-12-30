@@ -1,0 +1,10 @@
+Title: 90(R) SB 529 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 529 - Introduced version - Bill Text 90R7952 EBK-D By: Hinojosa of Hidalgo S.B. No. 529 A BILL TO BE ENTITLED AN ACT relating to a continuing education credit for certain veterinarians. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 801.307, Occupations Code, is amended by adding Subsection (a-2) to read as follows: (a-2)  Rules adopted under Subsection (a) must provide that a portion of the time spent by a veterinarian volunteering at an animal shelter or nonprofit organization performing spay and neuter procedures may be credited toward the required number of hours of continuing education. SECTION 2.  Not later than December 1, 2027, the State Board of Veterinary Medical Examiners shall adopt rules as necessary to comply with Section 801.307(a-2), Occupations Code, as added by this Act. SECTION 3.  The change in law made by this Act applies only to an application to renew a license to practice veterinary medicine that is submitted on or after January 1, 2028. An application submitted before January 1, 2028, is governed by the law in effect immediately before the effective date of this Act, and the former law is continued in effect for that purpose. SECTION 4.  This Act takes effect September 1, 2027.

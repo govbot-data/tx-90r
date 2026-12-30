@@ -1,0 +1,10 @@
+Title: 90(R) HB 1556 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1556 - Introduced version - Bill Text 90R4101 GJD-D By: Howard H.B. No. 1556 A BILL TO BE ENTITLED AN ACT relating to increasing the criminal penalty for the offense of indecent exposure. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 21.08(b), Penal Code, is amended to read as follows: (b)  An offense under this section is a Class A [B] misdemeanor, except that the offense is: (1)  a state jail felony [Class A misdemeanor] if it is shown on the trial of the offense that the defendant has been previously convicted one time of an offense under this section; (2)  a [state jail] felony of the third degree if it is shown on the trial of the offense that the defendant has been previously convicted two or more times of an offense under this section; or (3)  a felony of the second [third] degree if the actor is civilly committed as a sexually violent predator under Chapter 841, Health and Safety Code. SECTION 2.  The change in law made by this Act applies only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date. SECTION 3.  This Act takes effect September 1, 2027.

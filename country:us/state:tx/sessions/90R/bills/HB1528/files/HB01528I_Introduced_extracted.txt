@@ -1,0 +1,10 @@
+Title: 90(R) HB 1528 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1528 - Introduced version - Bill Text 90R5885 CMO-D By: Plesa H.B. No. 1528 A BILL TO BE ENTITLED AN ACT relating to the calculation of average daily attendance for purposes of the Foundation School Program. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Subchapter A, Chapter 48, Education Code, is amended by adding Section 48.0075 to read as follows: Sec. 48.0075.  AVERAGE DAILY ATTENDANCE ADJUSTMENT. (a) After making all other adjustments required under this chapter to a school district's average daily attendance, the commissioner shall multiply the district's average daily attendance by 1.01. (b)  Notwithstanding any other provision of this chapter, for purposes of this title, a school district's average daily attendance adjusted under this section is considered to be the district's average daily attendance as determined under Section 48.005. SECTION 2.  This Act takes effect September 1, 2027.

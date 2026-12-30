@@ -1,0 +1,10 @@
+Title: 90(R) HB 1593 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1593 - Introduced version - Bill Text 90R1306 CJD-D By: Dean H.B. No. 1593 A BILL TO BE ENTITLED AN ACT relating to an exemption from sales and use taxes for certain impact-resistant roofing shingles. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Subchapter H, Chapter 151, Tax Code, is amended by adding Section 151.360 to read as follows: Sec. 151.360.  IMPACT-RESISTANT ROOFING SHINGLES. (a) The sale, storage, use, or other consumption of roofing shingles is exempted from the taxes imposed by this chapter if the roofing shingles: (1)  are intended to be installed on a structure located in this state; and (2)  meet or exceed Class 4 impact-resistance standards published by Underwriters Laboratories (UL 2218), as those standards existed on September 1, 2027. (b)  The comptroller may require a person who sells or purchases, stores, uses, or otherwise consumes impact-resistant roofing shingles exempted under this section to submit to the comptroller a label or other documentation provided by the manufacturer of the roofing shingles verifying that the roofing shingles meet or exceed at least the standards described by Subsection (a)(2). (c)  The comptroller may adopt rules necessary to implement and administer this section. SECTION 2.  The change in law made by this Act does not affect tax liability accruing before the effective date of this Act.  That liability continues in effect as if this Act had not been enacted, and the former law is continued in effect for the collection of taxes due and for civil and criminal enforcement of the liability for those taxes. SECTION 3.  This Act takes effect September 1, 2027.

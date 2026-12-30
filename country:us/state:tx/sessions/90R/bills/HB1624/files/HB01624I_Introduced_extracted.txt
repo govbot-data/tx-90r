@@ -1,0 +1,10 @@
+Title: 90(R) HB 1624 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1624 - Introduced version - Bill Text 90R997 JSC-F By: Bryant H.B. No. 1624 A BILL TO BE ENTITLED AN ACT relating to the unauthorized transportation of a firearm into Mexico; creating a criminal offense. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Chapter 46, Penal Code, is amended by adding Section 46.145 to read as follows: Sec. 46.145.  UNAUTHORIZED TRANSPORTATION OF FIREARM. (a) A person commits an offense if the person: (1)  purchases a firearm in this state with the intent to: (A)  transport the firearm across the international border of this state into Mexico; and (B)  sell or distribute the firearm in Mexico; or (2)  transports a firearm across the international border of this state into Mexico for the purpose described by Subdivision (1)(B). (b)  It is a defense to prosecution under this section that the actor's conduct was authorized by federal law. (c)  An offense under this section is a state jail felony. (d)  If conduct that constitutes an offense under this section also constitutes an offense under any other law, the actor may be prosecuted under this section, the other law, or both. SECTION 2.  This Act takes effect September 1, 2027.

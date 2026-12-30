@@ -1,0 +1,10 @@
+Title: 90(R) HB 1518 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1518 - Introduced version - Bill Text 90R552 GP-D By: González of Dallas H.B. No. 1518 A BILL TO BE ENTITLED AN ACT relating to the repeal of an exemption for learning pods from certain local governmental regulations. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Chapter 27, Education Code, is repealed. SECTION 2.  This Act takes effect September 1, 2027.

@@ -1,0 +1,10 @@
+Title: 90(R) HB 1502 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1502 - Introduced version - Bill Text 90R3321 AND-F By: Curry H.B. No. 1502 A BILL TO BE ENTITLED AN ACT relating to requiring the adjustment of authorized impoundment and storage fees for vehicles stored at vehicle storage facilities. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 2303.1552(b), Occupations Code, is amended to read as follows: (b)  Each odd-numbered year, the commission, not later than November 1: (1)  by rule shall [may] adjust the impoundment fee under Section 2303.155(b)(2) and the storage fees under Section 2303.155(b)(3) by an amount equal to the amount of the applicable fee in effect on December 31 of the preceding year multiplied by the percentage increase or decrease in the consumer price index during the preceding state fiscal biennium; and (2) [if the fees are adjusted under Subdivision (1),]  shall publish the adjusted fees on the department's Internet website. SECTION 2.  Not later than November 1, 2027, the Texas Commission of Licensing and Regulation shall adopt rules adjusting the fees and publish the adjusted fees as required by Section 2303.1552(b), Occupations Code, as amended by this Act. SECTION 3.  This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house, as provided by Section 39, Article III, Texas Constitution.  If this Act does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2027.

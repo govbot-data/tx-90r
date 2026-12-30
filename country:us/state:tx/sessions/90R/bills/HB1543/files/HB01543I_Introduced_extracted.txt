@@ -1,0 +1,10 @@
+Title: 90(R) HB 1543 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1543 - Introduced version - Bill Text By: Perez of El Paso H.B. No. 1543 A BILL TO BE ENTITLED AN ACT relating to the repeal of the limitation on the amount of the sales and use taxes imposed on boats and boat motors. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 160.026, Tax Code, is repealed. SECTION 2.  The change in law made by this Act does not affect tax liability accruing before the effective date of this Act.  That liability continues in effect as if this Act had not been enacted, and the former law is continued in effect for the collection of taxes due and for civil and criminal enforcement of the liability for those taxes. SECTION 3.  This Act takes effect September 1, 2027.

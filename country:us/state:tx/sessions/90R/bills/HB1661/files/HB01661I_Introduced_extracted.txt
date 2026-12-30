@@ -1,0 +1,10 @@
+Title: 90(R) HB 1661 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1661 - Introduced version - Bill Text By: Vasut H.B. No. 1661 A BILL TO BE ENTITLED AN ACT relating to the construction of measurements of distance in codes, statutes, and rules subject to the Code Construction Act and in all civil statutes. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Subchapter C, Chapter 311, Government Code, is amended by adding Section 311.037 to read as follows: Sec. 311.037.  DISTANCE. Unless expressly provided otherwise, distance is measured along the shortest straight line on a horizontal plane between two points (i.e., as the crow flies). SECTION 2.  Subchapter A, Chapter 312, Government Code, is amended by adding Section 312.017 to read as follows: Sec. 312.017.  DISTANCE. Unless expressly provided otherwise, distance is measured along the shortest straight line on a horizontal plane between two points (i.e., as the crow flies). SECTION 3.  This Act takes effect September 1, 2027.

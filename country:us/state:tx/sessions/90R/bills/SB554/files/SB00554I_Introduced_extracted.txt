@@ -1,0 +1,10 @@
+Title: 90(R) SB 554 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 554 - Introduced version - Bill Text 90R5637 GJD-D By: Menéndez S.B. No. 554 A BILL TO BE ENTITLED AN ACT relating to information regarding Texas Department of Criminal Justice parenting programs. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Subchapter A, Chapter 501, Government Code, is amended by adding Section 501.028 to read as follows: Sec. 501.028.  PARENTING PROGRAM INFORMATION. (a) The department shall adopt a policy governing the dissemination of information regarding department parenting programs to: (1)  incarcerated parents of minor children; and (2)  the primary caregivers of those children. (b)  The policy must require the department to: (1)  screen each inmate during the diagnostic process to determine whether the inmate is a parent of a minor child; (2)  provide information concerning department parenting programs to each incarcerated parent identified under Subdivision (1) and the primary caregiver of the parent's minor children; (3)  post information concerning department parenting programs on the department's Internet website and on signs in each dormitory or cellblock in which an incarcerated parent is housed; and (4)  make the department's Internet website containing the information described by Subdivision (3) accessible on any tablet or other electronic device provided to an incarcerated parent by the department. SECTION 2.  This Act takes effect September 1, 2027.

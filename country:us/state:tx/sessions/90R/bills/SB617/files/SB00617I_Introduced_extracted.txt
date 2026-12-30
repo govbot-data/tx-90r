@@ -1,0 +1,10 @@
+Title: 90(R) SB 617 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 617 - Introduced version - Bill Text 90R3175 AND-D By: Cook of Tarrant S.B. No. 617 A BILL TO BE ENTITLED AN ACT relating to the inclusion of information about active threat survival and roadway de-escalation in the curriculum of driver education and driving safety courses. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Subchapter C, Chapter 1001, Education Code, is amended by adding Section 1001.111 to read as follows: Sec. 1001.111.  INFORMATION RELATING TO ACTIVE THREAT SURVIVAL AND ROADWAY DE-ESCALATION. (a) The commission by rule shall require that information relating to active threat survival and roadway de-escalation be included in the curriculum of each driver education course or driving safety course. The curriculum must include information regarding: (1)  emergency escape decision-making; (2)  threat-informed defensive driving; (3)  survival-focused driver response training; (4)  critical incident vehicle safety; and (5)  the defense of necessity under Section 9.22, Penal Code. (b)  In developing rules under this section, the commission shall consult with the Department of Public Safety, local law enforcement agencies, and experts in the field of public safety. SECTION 2.  (a) As soon as practicable after the effective date of this Act, the Texas Commission of Licensing and Regulation shall adopt the rules required by Section 1001.111, Education Code, as added by this Act. (b)  Each driver education course or driving safety course held on or after January 1, 2028, shall include in the course's curriculum the information required by the rules adopted under Section 1001.111, Education Code, as added by this Act. SECTION 3.  This Act takes effect September 1, 2027.

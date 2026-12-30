@@ -1,0 +1,10 @@
+Title: 90(R) SB 553 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 553 - Introduced version - Bill Text 90R5597 EMS-D By: Menéndez S.B. No. 553 A BILL TO BE ENTITLED AN ACT relating to vouchers distributed through the specialized telecommunications assistance program. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 56.153(d), Utilities Code, is amended to read as follows: (d)  An individual who has exchanged a voucher for a specialized telecommunications device is not eligible to receive another voucher before the third [fifth] anniversary of the date the individual exchanged the previously issued voucher unless, before that date, the recipient develops a need for a different type of telecommunications device or service under the program because the recipient's disability changes or the recipient acquires another disability. SECTION 2.  This Act takes effect September 1, 2027.

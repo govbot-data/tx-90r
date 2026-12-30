@@ -1,0 +1,10 @@
+Title: 90(R) SB 527 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 527 - Introduced version - Bill Text 90R5137 ANG-D By: Rehmet S.B. No. 527 A BILL TO BE ENTITLED AN ACT relating to the preparing and retaining educators through partnership program allotment under the Foundation School Program. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 48.157(d), Education Code, is amended to read as follows: (d)  In addition to the funding under Subsection (b), a district is entitled to: (1)  an additional $2,000 for each teacher candidate described by Subsection (b)(1), (2), or (3) who is a candidate for certification in bilingual education or special education; and (2)  an additional $500 for each teacher candidate described by Subsection (b)(1), (2), or (3) who is completing preservice practice hours at a campus in the district that received an overall performance rating under Section 39.054 of D or F for the preceding school year. SECTION 2.  This Act takes effect September 1, 2027.

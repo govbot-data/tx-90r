@@ -1,0 +1,10 @@
+Title: 90(R) HB 1481 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1481 - Introduced version - Bill Text By: Vasut H.B. No. 1481 A BILL TO BE ENTITLED AN ACT relating to the length of time that the notice of certain meetings held by a governmental body must be posted under the open meetings law. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 551.043(a), Government Code, is amended to read as follows: (a)  Except as provided by Sections 551.044, 551.045, 551.046, and 551.1281, the [The] notice of a meeting of a governmental body must be posted in a place readily accessible to the general public at all times for at least: (1)  72 hours [three business days] before the scheduled time [date] of the meeting; or (2)  three business days before the scheduled date of the meeting if the governmental body will consider a matter regarding: (A)  the increase of a tax rate; or (B)  the issuance of public debt [, except as provided by Sections 551.044, 551.045, 551.046, and 551.1281]. SECTION 2.  This Act takes effect September 1, 2027.

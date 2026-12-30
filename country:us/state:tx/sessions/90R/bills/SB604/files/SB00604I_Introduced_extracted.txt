@@ -1,0 +1,10 @@
+Title: 90(R) SB 604 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 604 - Introduced version - Bill Text 90R4014 SCF-D By: Blanco S.B. No. 604 A BILL TO BE ENTITLED AN ACT relating to an affirmative defense to a cause of action based on the provision, sale, or service of an alcoholic beverage to an intoxicated person. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Section 2.02, Alcoholic Beverage Code, is amended by adding Subsection (d) to read as follows: (d)  It is an affirmative defense to a cause of action under Subsection (b) arising from an intoxicated individual's operation of a motor vehicle that the provider of the alcoholic beverage verified the intoxicated individual left the location where the alcoholic beverage was provided in a taxi or rideshare. SECTION 2.  Section 2.02(d), Alcoholic Beverage Code, as added by this Act, applies only to a cause of action that accrues on or after the effective date of this Act. SECTION 3.  This Act takes effect September 1, 2027.

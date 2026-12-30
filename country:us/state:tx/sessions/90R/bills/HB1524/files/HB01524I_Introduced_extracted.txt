@@ -1,0 +1,10 @@
+Title: 90(R) HB 1524 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) HB 1524 - Introduced version - Bill Text 90R5740 JAM-D By: Curry H.B. No. 1524 A BILL TO BE ENTITLED AN ACT relating to customers eligible for a discount program provided by a toll project entity. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  The heading to Section 372.053, Transportation Code, is amended to read as follows: Sec. 372.053.  [PEACE OFFICER AND VETERAN] DISCOUNT AND WAIVER PROGRAMS [PROGRAM]. SECTION 2.  Section 372.053, Transportation Code, is amended by amending Subsection (a-2) and adding Subsection (a-3) to read as follows: (a-2)  A toll project entity may limit to no more than two the number of transponders issued to a participant in the entity's waiver program for which free or discounted use of the entity's toll project is provided under Subsection (a-1) or (a-3). A toll project entity that adopts a limit under this subsection shall allow a participant to be issued one extra transponder on a demonstration of hardship by the participant, as determined by the entity. (a-3)  A toll project entity shall establish a waiver program for electronic toll collection customers to provide free use of the entity's toll project by an electronic toll collection customer whose account relates to a vehicle registered to a: (1)  paramedic; (2)  peace officer; (3)  firefighter; (4)  member of the United States military forces serving on active duty; or (5)  full-time state employee. SECTION 3.  This Act takes effect September 1, 2027.

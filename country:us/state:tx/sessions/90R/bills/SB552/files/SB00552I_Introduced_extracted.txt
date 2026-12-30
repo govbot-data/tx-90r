@@ -1,0 +1,10 @@
+Title: 90(R) SB 552 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+90(R) SB 552 - Introduced version - Bill Text 90R5592 EG-F By: Menéndez S.B. No. 552 A BILL TO BE ENTITLED AN ACT relating to restrictions on the use of social security numbers to register the age of users by digital service providers. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Subchapter B, Chapter 509, Business & Commerce Code, is amended by adding Section 509.0515 to read as follows: Sec. 509.0515.  RESTRICTIONS ON USE OF SOCIAL SECURITY NUMBER TO REGISTER AGE OF USER. (a) A digital service provider shall provide at least one method to register a person's age under Section 509.051 that does not require the person to provide the person's social security number. (b)  Notwithstanding any other law, including Chapter 541, a digital service provider that obtains a person's social security number to register the person's age under Section 509.051: (1)  may use the social security number only for age registration purposes under that section, regardless of whether consent or consideration is given by or to the person to use the person's social security number for any other purpose; and (2)  shall destroy or erase the social security number immediately after completing the age registration required under that section. SECTION 2.  This Act takes effect September 1, 2027.

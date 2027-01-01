@@ -7,6 +7,7 @@
     "bill"
   ],
   "subject": [
+    "ATTORNEY GENERAL (V2811)",
     "Data Centers (IC4MU)",
     "Economic & Industrial Development--General (I0214)",
     "PUBLIC NOTICE (S0264)"
@@ -42,7 +43,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HB 1272",
+      "legislative_session": "90R",
+      "relation_type": "related"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",
@@ -82,6 +89,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T17:36:17Z",
     "text_extraction_latest_update": "2026-12-12T04:13:39.111579Z",
-    "text_extraction_from_logs_update": "2026-12-05T17:36:17Z"
+    "text_extraction_from_logs_update": "2026-12-05T17:36:17Z",
+    "content_latest_update": "2027-01-01T14:33:29Z"
   }
 }

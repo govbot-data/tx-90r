@@ -7,8 +7,10 @@
     "bill"
   ],
   "subject": [
+    "Education--Higher--General (I0231)",
     "Education--Higher--Institutions & Programs (I0223)",
-    "Human Relations (I0410)"
+    "Human Relations (I0410)",
+    "OFFICE OF THE OMBUDSMAN, TEXAS HIGHER EDUCATION COORDINATING BOARD (VI4AM)"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -41,7 +43,18 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "SB 125",
+      "legislative_session": "90R",
+      "relation_type": "companion"
+    },
+    {
+      "identifier": "HB 1230",
+      "legislative_session": "90R",
+      "relation_type": "related"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",
@@ -81,6 +94,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-30T06:39:38Z",
     "text_extraction_latest_update": "2026-12-30T06:43:43.647405Z",
-    "text_extraction_from_logs_update": "2026-12-30T06:39:38Z"
+    "text_extraction_from_logs_update": "2026-12-30T06:39:38Z",
+    "content_latest_update": "2027-01-01T14:33:29Z"
   }
 }

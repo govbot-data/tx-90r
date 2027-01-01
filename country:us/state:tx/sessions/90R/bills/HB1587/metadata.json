@@ -7,8 +7,11 @@
     "bill"
   ],
   "subject": [
+    "DIGITAL SIGNATURES (S0144)",
     "Elections--Registration & Suffrage (I0265)",
     "Electronic Information Systems (I0311)",
+    "INFORMATION RESOURCES, DEPARTMENT OF (V9827)",
+    "INTERNET (S0130)",
     "PUBLIC SAFETY, DEPARTMENT OF (V0251)",
     "SECRETARY OF STATE (V0042)"
   ],
@@ -43,7 +46,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HB 150",
+      "legislative_session": "90R",
+      "relation_type": "related"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",
@@ -83,6 +92,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-30T06:39:38Z",
     "text_extraction_latest_update": "2026-12-30T06:43:02.662715Z",
-    "text_extraction_from_logs_update": "2026-12-30T06:39:38Z"
+    "text_extraction_from_logs_update": "2026-12-30T06:39:38Z",
+    "content_latest_update": "2027-01-01T14:33:29Z"
   }
 }

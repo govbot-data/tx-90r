@@ -7,6 +7,7 @@
     "bill"
   ],
   "subject": [
+    "Charitable & Nonprofit Organizations (I0055)",
     "County Government--Employees/Officers (I0095)",
     "Ethics (I0345)",
     "LOBBYISTS & LOBBYING (S3141)",
@@ -43,7 +44,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "HB 1158",
+      "legislative_session": "90R",
+      "relation_type": "related"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced",
@@ -83,6 +90,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-12T04:10:27Z",
     "text_extraction_latest_update": "2026-12-12T04:22:05.304256Z",
-    "text_extraction_from_logs_update": "2026-12-12T04:10:27Z"
+    "text_extraction_from_logs_update": "2026-12-12T04:10:27Z",
+    "content_latest_update": "2027-01-01T14:33:29Z"
   }
 }

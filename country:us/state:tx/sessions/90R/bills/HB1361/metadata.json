@@ -7,9 +7,13 @@
     "bill"
   ],
   "subject": [
+    "COMPTROLLER OF PUBLIC ACCOUNTS (V2608)",
+    "EDUCATION AGENCY, TEXAS (V9941)",
     "EDUCATION, COMMISSIONER OF (V9954)",
     "Education--Higher--Admission & Attendance (I0257)",
-    "Education--Primary & Secondary--Finance (I0250)"
+    "Education--Primary & Secondary--Admission & Attendance (I0227)",
+    "Education--Primary & Secondary--Finance (I0250)",
+    "Education--School Districts (I0220)"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -47,6 +51,11 @@
       "identifier": "SB 310",
       "legislative_session": "90R",
       "relation_type": "companion"
+    },
+    {
+      "identifier": "HB 1572",
+      "legislative_session": "90R",
+      "relation_type": "related"
     }
   ],
   "versions": [
@@ -88,6 +97,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T17:36:17Z",
     "text_extraction_latest_update": "2026-12-12T04:20:00.053486Z",
-    "text_extraction_from_logs_update": "2026-12-05T17:36:17Z"
+    "text_extraction_from_logs_update": "2026-12-05T17:36:17Z",
+    "content_latest_update": "2027-01-01T14:33:29Z"
   }
 }

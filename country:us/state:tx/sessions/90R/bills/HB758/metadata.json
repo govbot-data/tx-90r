@@ -8,7 +8,8 @@
   ],
   "subject": [
     "Family--Marriage Relationship (I0350)",
-    "MARRIAGE LICENSES (S0031)"
+    "MARRIAGE LICENSES (S0031)",
+    "Minors--General (I0537)"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -44,6 +45,11 @@
   "related_bills": [
     {
       "identifier": "HB 1095",
+      "legislative_session": "90R",
+      "relation_type": "related"
+    },
+    {
+      "identifier": "HB 1186",
       "legislative_session": "90R",
       "relation_type": "related"
     }
@@ -87,6 +93,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-05T17:36:17Z",
     "text_extraction_latest_update": "2026-12-12T04:17:58.485399Z",
-    "text_extraction_from_logs_update": "2026-12-05T17:36:17Z"
+    "text_extraction_from_logs_update": "2026-12-05T17:36:17Z",
+    "content_latest_update": "2027-01-01T14:33:30Z"
   }
 }

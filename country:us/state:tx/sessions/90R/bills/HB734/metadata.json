@@ -88,8 +88,10 @@
   },
   "_processing": {
     "logs_latest_update": "2026-12-05T17:36:17Z",
-    "text_extraction_latest_update": "2026-12-12T04:13:39.111579Z",
+    "text_extraction_latest_update": "2027-01-01T14:34:17.117898Z",
     "text_extraction_from_logs_update": "2026-12-05T17:36:17Z",
-    "content_latest_update": "2027-01-01T14:33:29Z"
+    "content_latest_update": "2027-01-01T14:33:29Z",
+    "text_extraction_from_content_update": "2027-01-01T14:33:29Z",
+    "substance_rebuild": "tx/90R:2027-01-01-tx-map-text"
   }
 }

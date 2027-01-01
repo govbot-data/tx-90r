@@ -94,6 +94,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-30T06:39:38Z",
     "text_extraction_latest_update": "2026-12-30T06:41:39.250303Z",
-    "text_extraction_from_logs_update": "2026-12-30T06:39:38Z"
+    "text_extraction_from_logs_update": "2026-12-30T06:39:38Z",
+    "substance_rebuild": "tx/90R:2027-01-01-tx-map-text"
   }
 }

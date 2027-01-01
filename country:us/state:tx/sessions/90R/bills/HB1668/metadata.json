@@ -83,6 +83,10 @@
     "division_id": "ocd-division/country:us/state:tx"
   },
   "_processing": {
-    "logs_latest_update": "2027-01-01T14:33:29Z"
+    "logs_latest_update": "2027-01-01T14:33:29Z",
+    "text_extraction_latest_update": "2027-01-01T14:34:11.277745Z",
+    "text_extraction_from_logs_update": "2027-01-01T14:33:29Z",
+    "text_extraction_from_content_update": "",
+    "substance_rebuild": "tx/90R:2027-01-01-tx-map-text"
   }
 }

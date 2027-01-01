@@ -96,8 +96,10 @@
   },
   "_processing": {
     "logs_latest_update": "2026-12-05T17:36:17Z",
-    "text_extraction_latest_update": "2026-12-12T04:20:00.053486Z",
+    "text_extraction_latest_update": "2027-01-01T14:34:15.988936Z",
     "text_extraction_from_logs_update": "2026-12-05T17:36:17Z",
-    "content_latest_update": "2027-01-01T14:33:29Z"
+    "content_latest_update": "2027-01-01T14:33:29Z",
+    "text_extraction_from_content_update": "2027-01-01T14:33:29Z",
+    "substance_rebuild": "tx/90R:2027-01-01-tx-map-text"
   }
 }
